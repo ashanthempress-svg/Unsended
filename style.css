@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Unsended | SoftChaos Studio</title>
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <div class="particles"></div>
+
+  <main class="app">
+    <section class="hero">
+      <p class="brand">SoftChaos Studio</p>
+
+      <div>
+        <h1>Unsended</h1>
+
+        <div class="divider">✦</div>
+
+        <p class="subtitle">
+          For the words that stayed in your chest instead of leaving your mouth.
+        </p>
+      </div>
+
+      <p class="footer-text">Write. Reflect. Release.</p>
+    </section>
+
+    <section class="work-area">
+      <div class="glass-card">
+        <label for="messageInput">Your unsent message</label>
+
+        <textarea
+          id="messageInput"
+          placeholder="Type the message you almost sent..."
+        ></textarea>
+
+        <p class="choose">Choose a mode</p>
+
+        <div class="modes">
+          <button class="mode active" data-mode="poetic">Poetic</button>
+          <button class="mode" data-mode="grounded">Grounded</button>
+          <button class="mode" data-mode="closure">Closure</button>
+        </div>
+        a {
+  text-decoration: none;
+}
+
+.premium-grid a {
+  width: 100%;
+}
+
+.premium-grid button {
+  width: 100%;
+}
+
+        <p class="choose">Choose the depth</p>
+
+        <div class="depth-select">
+          <button class="depth active" data-depth="soft">Soft</button>
+          <button class="depth" data-depth="deep">Deep</button>
+          <button class="depth" data-depth="brutal">Brutal Honesty</button>
+        </div>
+
+        <button id="transformBtn">Transform the feeling ✦</button>
+      </div>
+
+      <div id="resultBox" class="result-box">
+        <h2>Your Reflection</h2>
+
+        <p id="resultText">
+          Your reflection will appear here...
+        </p>
+
+        <button id="copyBtn">Copy Reflection ✦</button>
+
+        <button id="againBtn">Generate Another Reflection ↺</button>
+      </div>
+    </section>
+  </main>
+.offer-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 12px;
+  margin-top: 18px;
+}
+
+.offer-grid a {
+  text-decoration: none;
+}
+
+.offer-grid button {
+  width: 100%;
+  background: linear-gradient(135deg, #b96a62, #5a2623);
+}
+  <script src="script.js"></script>
+</body>
+</html>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: Georgia, serif;
+  color: white;
+
+  background:
+    linear-gradient(rgba(0,0,0,.42), rgba(0,0,0,.78)),
+    url("clouds.jpg");
+
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+
+  overflow-x: hidden;
+}
+
+.app {
+  min-height: 100vh;
+
+  display: grid;
+  grid-template-columns: .9fr 1.1fr;
+
+  gap: 35px;
+  padding: 45px;
+}
+
+.hero,
+.work {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 18px;
+}
+
+.brand,
+.small {
+  letter-spacing: 5px;
+  text-transform: uppercase;
+  color: #ffd0c4;
+  font-size: 12px;
+}
+
+h1 {
+  font-size: 96px;
+  font-weight: normal;
+  margin: 0;
+
+  text-shadow:
+    0 0 40px rgba(255,180,160,.5);
+}
+
+.subtitle {
+  font-size: 24px;
+  max-width: 440px;
+  line-height: 1.5;
+}
+
+.card,
+.result,
+.history,
+.signup {
+  background: rgba(10, 8, 9, 0.58);
+
+  border:
+    1px solid rgba(255,210,200,.22);
+
+  border-radius: 28px;
+
+  padding: 28px;
+
+  backdrop-filter: blur(16px);
+
+  box-shadow:
+    0 30px 90px rgba(0,0,0,.55);
+}
+
+textarea,
+input {
+  width: 100%;
+
+  padding: 20px;
+
+  border-radius: 18px;
+
+  border:
+    1px solid rgba(255,210,200,.3);
+
+  background:
+    rgba(0,0,0,.35);
+
+  color: white;
+
+  font-size: 18px;
+
+  outline: none;
+
+  font-family: Georgia, serif;
+}
+
+textarea {
+  min-height: 200px;
+  line-height: 1.6;
+  resize: vertical;
+}
+
+textarea::placeholder,
+input::placeholder {
+  color: rgba(255,255,255,.45);
+}
+
+button {
+  padding: 15px;
+
+  border-radius: 16px;
+
+  border:
+    1px solid rgba(255,210,200,.2);
+
+  background:
+    rgba(185,106,98,.55);
+
+  color: white;
+
+  font-family: Georgia, serif;
+  font-size: 16px;
+
+  cursor: pointer;
+
+  transition: .25s ease;
+}
+
+button:hover {
+  background:
+    rgba(210,130,120,.75);
+
+  transform: translateY(-1px);
+}
+
+.buttons,
+.share-buttons {
+  display: grid;
+
+  grid-template-columns: repeat(3, 1fr);
+
+  gap: 10px;
+
+  margin: 10px 0 18px;
+}
+
+.mode.active,
+.depth.active {
+  box-shadow:
+    0 0 22px rgba(255,210,200,.5);
+
+  background:
+    rgba(255,180,160,.25);
+
+  border-color:
+    rgba(255,210,200,.5);
+}
+
+#transformBtn {
+  width: 100%;
+
+  background:
+    linear-gradient(
+      135deg,
+      #b96a62,
+      #5a2623
+    );
+}
+
+#resultText {
+  font-size: 20px;
+
+  line-height: 1.75;
+
+  font-style: italic;
+
+  white-space: pre-line;
+
+  color:
+    rgba(255,255,255,.88);
+}
+
+.result.glow {
+  box-shadow:
+    0 0 45px rgba(255,210,200,.25),
+    0 30px 90px rgba(0,0,0,.6);
+}
+
+.notice {
+  color: #ffd0c4;
+
+  font-size: 15px;
+
+  line-height: 1.5;
+}
+
+.history-item {
+  border-top:
+    1px solid rgba(255,210,200,.18);
+
+  padding-top: 14px;
+  margin-top: 14px;
+
+  color:
+    rgba(255,255,255,.78);
+
+  font-size: 15px;
+
+  line-height: 1.5;
+}
+
+.offer-grid {
+  display: grid;
+
+  grid-template-columns: 1fr;
+
+  gap: 12px;
+
+  margin-top: 18px;
+}
+
+.offer-grid a {
+  text-decoration: none;
+}
+
+.offer-grid button {
+  width: 100%;
+
+  background:
+    linear-gradient(
+      135deg,
+      #b96a62,
+      #5a2623
+    );
+}
+
+@media (max-width: 950px) {
+
+  .app {
+    grid-template-columns: 1fr;
+    padding: 24px;
+  }
+
+  h1 {
+    font-size: 64px;
+  }
+
+  .buttons,
+  .share-buttons {
+    grid-template-columns: 1fr;
+  }
+
+}

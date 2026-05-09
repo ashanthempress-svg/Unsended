@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Unsended | SoftChaos Studio</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <main class="app">
+
+    <section class="hero">
+      <p class="brand">SoftChaos Studio</p>
+
+      <h1>Unsended</h1>
+
+      <p class="subtitle">
+        For the words that stayed in your chest instead of leaving your mouth.
+      </p>
+
+      <p class="small" id="streakText">
+        Night 1 of releasing instead of reacting.
+      </p>
+
+      <div class="signup">
+        <p class="small">Get deeper reflections</p>
+
+        <p class="notice">
+          Join the early list for premium emotional reports, nervous system insights, and private reflection tools.
+        </p>
+
+        <input
+          id="emailInput"
+          type="email"
+          placeholder="Enter your email..."
+        >
+
+        <button
+          type="button"
+          id="emailBtn"
+        >
+          Join the waitlist ✦
+        </button>
+
+        <p
+          class="notice"
+          id="emailStatus"
+        ></p>
+      </div>
+    </section>
+
+    <section class="work">
+
+      <div class="card">
+
+        <p class="small">
+          Your unsent message
+        </p>
+
+        <textarea
+          id="messageInput"
+          placeholder="Type the message you almost sent..."
+        ></textarea>
+
+        <p class="small">
+          Choose a mode
+        </p>
+
+        <div class="buttons">
+
+          <button
+            type="button"
+            class="mode active"
+            data-mode="poetic"
+          >
+            Poetic
+          </button>
+
+          <button
+            type="button"
+            class="mode"
+            data-mode="grounded"
+          >
+            Grounded
+          </button>
+
+          <button
+            type="button"
+            class="mode"
+            data-mode="closure"
+          >
+            Closure
+          </button>
+
+        </div>
+
+        <p class="small">
+          Choose depth
+        </p>
+
+        <div class="buttons">
+
+          <button
+            type="button"
+            class="depth active"
+            data-depth="soft"
+          >
+            Soft
+          </button>
+
+          <button
+            type="button"
+            class="depth"
+            data-depth="deep"
+          >
+            Deep
+          </button>
+
+          <button
+            type="button"
+            class="depth"
+            data-depth="brutal"
+          >
+            Brutal
+          </button>
+
+        </div>
+
+        <button
+          type="button"
+          id="transformBtn"
+        >
+          Transform the feeling ✦
+        </button>
+
+      </div>
+
+      <div
+        class="result"
+        id="resultBox"
+      >
+
+        <h2>Your Reflection</h2>
+
+        <p id="resultText">
+          Your reflection will appear here...
+        </p>
+
+        <div class="share-buttons">
+
+          <button
+            type="button"
+            id="againBtn"
+          >
+            Generate Again ↺
+          </button>
+
+          <button
+            type="button"
+            id="copyBtn"
+          >
+            Copy ✦
+          </button>
+
+          <button
+            type="button"
+            id="imageBtn"
+          >
+            Save Image ✦
+          </button>
+
+        </div>
+
+        <button
+          type="button"
+          id="saveBtn"
+          style="width:100%; margin-top:12px;"
+        >
+          Save to History ✦
+        </button>
+
+      </div>
+
+      <div class="card">
+
+        <p class="small">
+          Go Deeper
+        </p>
+
+        <p class="notice">
+          Want a deeper read on what your message reveals?
+        </p>
+
+        <div class="offer-grid">
+
+          <a
+            href="https://ko-fi.com/ashanthem"
+            target="_blank"
+          >
+            <button type="button">
+              Pattern Analysis · $5
+            </button>
+          </a>
+
+          <a
+            href="https://ko-fi.com/ashanthem"
+            target="_blank"
+          >
+            <button type="button">
+              Nervous System Read · $7
+            </button>
+          </a>
+
+          <a
+            href="https://ko-fi.com/ashanthem"
+            target="_blank"
+          >
+            <button type="button">
+              Full Emotional Report · $12
+            </button>
+          </a>
+
+        </div>
+
+        <p class="notice">
+          After purchase, send your unsent message and chosen option through Ko-fi.
+        </p>
+
+      </div>
+
+      <div class="history">
+
+        <p class="small">
+          Reflection History
+        </p>
+
+        <div id="historyList"></div>
+
+      </div>
+
+    </section>
+
+  </main>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
